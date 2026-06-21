@@ -1,0 +1,81 @@
+# Zig build outputs
+zig-out/
+.zig-cache/
+
+# Optional cache directories (older Zig versions/tools)
+zig-cache/
+
+# Build directories (if used)
+build/
+dist/
+out/
+
+# Compiled executables and libraries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+
+# Debugging / profiling
+*.prof
+*.gcda
+*.gcno
+*.gcov
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains IDEs (CLion, IntelliJ, etc.)
+.idea/
+*.iml
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+
+# Vim
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+.directory
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Test artifacts
+test-results/
+
+# Environment files
+.env
+.env.*
+
+# Package managers (if used)
+node_modules/
